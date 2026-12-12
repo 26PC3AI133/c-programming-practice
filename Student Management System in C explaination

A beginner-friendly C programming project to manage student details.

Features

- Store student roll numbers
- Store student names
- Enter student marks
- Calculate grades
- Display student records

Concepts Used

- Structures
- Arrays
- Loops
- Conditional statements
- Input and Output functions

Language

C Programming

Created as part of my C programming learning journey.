@@ -1,0 +1,25 @@
+Student Management System in C
+
+A beginner-friendly C programming project to manage student details.
+
+Features
+
+- Store student roll numbers
+- Store student names
+- Enter student marks
+- Calculate grades
+- Display student records
+
+Concepts Used
+
+- Structures
+- Arrays
+- Loops
+- Conditional statements
+- Input and Output functions
+
+Language
+
+C Programming
+
+Created as part of my C programming learning journey.
